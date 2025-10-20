@@ -1,6 +1,10 @@
 <?xml version="1.0"?>
 <robot name="dm_room" xmlns:xacro="http://ros.org/wiki/xacro">
 
+  <material name="region">
+    <color rgba="1 1 0 0.2"/>
+  </material>
+
   <xacro:include filename="$(find iai_refills_lab)/urdf/dm_shelf_macros.urdf.xacro"/>
   <xacro:include filename="$(find iai_refills_lab)/urdf/dm_shelves.urdf.xacro"/>
 
